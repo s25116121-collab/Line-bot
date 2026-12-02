@@ -1,0 +1,8 @@
+{
+  "name": "迷霧珍寶｜HTML5 珍寶抽獎與換裝模擬器",
+  "description": "迷霧珍寶 HTML5 珍寶抽取與即時動態角色換裝模擬器，完整實作保底機制、定時燈泡資源循環與 30 款可穿戴服裝衣櫃。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
