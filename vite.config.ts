@@ -4,9 +4,8 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(({command}) => {
+export default defineConfig(() => {
   return {
-    base: command === 'build' ? '/Line-bot/' : '/',
     plugins: [
       react(),
       tailwindcss(),
