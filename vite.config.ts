@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(({command}) => {
   return {
-    base: command === 'build' ? '/你的倉庫名稱/' : '/',
+    base: command === 'build' ? '/Line-bot/' : '/',
     plugins: [
       react(),
       tailwindcss(),
